@@ -1,0 +1,12 @@
+requests
+pydantic
+python-dotenv
+openai
+praw
+sqlalchemy
+psycopg2-binary
+PyGithub
+feedparser
+apify-client
+fastapi
+uvicorn
